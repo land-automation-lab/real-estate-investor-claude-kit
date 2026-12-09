@@ -64,5 +64,5 @@ Nothing is saved. The owner decides what to act on, and can drop an idea into `i
 ## Handoff
 
 - A nugget that becomes a new skill: use the skill-creator plugin.
-- A nugget that upgrades an existing skill: run `skill-review` on it first.
+- A nugget that upgrades an existing skill: name the skill and the change, and let the owner decide.
 - A nugget that needs a new tool or connection: tell the owner it needs a build, and note it in `inbox.md`.

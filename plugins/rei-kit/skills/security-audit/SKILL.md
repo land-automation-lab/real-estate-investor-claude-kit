@@ -64,7 +64,7 @@ Do not rotate keys, delete files or change settings by yourself. Say what to do,
 
 ## Follow-ups
 
-Keys found in many places: suggest `cost-analyzer` to see whether every service is still worth keeping. Layout problems: suggest `architecture-audit`.
+Keys found in many places: ask the owner whether every service is still worth keeping. Layout problems: suggest `health-check`.
 
 ## Does not do
 
