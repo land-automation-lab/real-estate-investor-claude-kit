@@ -1,0 +1,16 @@
+{
+  "name": "real-estate-investor-claude-kit",
+  "owner": {
+    "name": "land-automation-lab"
+  },
+  "metadata": {
+    "description": "A starter kit for real estate investors using Claude Code: a guided workspace setup, safety guards, and 19 skills that update themselves."
+  },
+  "plugins": [
+    {
+      "name": "rei-kit",
+      "source": "./plugins/rei-kit",
+      "description": "19 everyday skills: start my day, handoffs, saved rules, decisions, health and security checks, the council, folder design and more."
+    }
+  ]
+}
