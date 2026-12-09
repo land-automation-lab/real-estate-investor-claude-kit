@@ -8,7 +8,7 @@ A free starter kit for real estate investors who use Claude Code. You download o
 - **19 skills** you start with plain words: "start my day", "give me a handoff", "make this a rule", "run the council on...", "check my security", and more. The full list is in the kit's `playbook/SKILLS.md`
 - **Guards** that stop Claude from saving files in the wrong place or running risky commands
 - **7 free official add-ons** from Anthropic, including Superpowers
-- **The lessons** from a year of running a land business with Claude, so you can skip the mistakes
+- **The lessons** from nine months of running a land business with Claude, so you can skip the mistakes
 
 The skills update themselves. When one gets better here, you get the new version in your next chat. Nothing to download again.
 
